@@ -124,7 +124,7 @@ export default function RootLayout({
       <head>
         <script
           async
-          src="https://www.googletagmanager.com/gtag/js?id=GTM-KW52F68G"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-WDXS4QVV"
         />
         <script
           dangerouslySetInnerHTML={{
