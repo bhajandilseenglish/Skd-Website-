@@ -122,6 +122,19 @@ export default function RootLayout({
       className={`${plusJakarta.variable} ${inter.className} h-full scroll-smooth`}
     >
       <head>
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=GTM-KW52F68G"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+`,
+          }}
+        />
         <StructuredData />
       </head>
       <body className="min-h-full flex flex-col bg-white text-[#172B45] antialiased">
