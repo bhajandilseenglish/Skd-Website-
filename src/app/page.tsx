@@ -12,6 +12,7 @@ import SocialProofSection from "@/components/home/SocialProofSection";
 import CampusGalleryPreview from "@/components/home/CampusGalleryPreview";
 import KnowledgeHubPreview from "@/components/home/KnowledgeHubPreview";
 import PremiumCounsellingCTA from "@/components/home/PremiumCounsellingCTA";
+import FreeCounsellingPopup from "@/components/home/FreeCounsellingPopup";
 
 export default function HomePage() {
   return (
@@ -54,6 +55,9 @@ export default function HomePage() {
 
       {/* SECTION 12: PREMIUM COUNSELLING CTA & ADMISSIONS FORM */}
       <PremiumCounsellingCTA />
+
+      {/* BOTTOM-RIGHT FREE COUNSELLING POPUP (5s DELAY) */}
+      <FreeCounsellingPopup />
     </div>
   );
 }
