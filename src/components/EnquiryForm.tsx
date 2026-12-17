@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import { useRouter } from "next/navigation";
 import { CheckCircle2, AlertCircle, Loader2, Send, ShieldCheck, Sparkles } from "lucide-react";
 import { coursesData } from "@/data/courses";
 
@@ -15,6 +16,7 @@ export default function EnquiryForm({
   source = "Website Form",
   compact = false,
 }: EnquiryFormProps) {
+  const router = useRouter();
   const [formData, setFormData] = useState({
     name: "",
     mobile: "",
@@ -113,6 +115,7 @@ export default function EnquiryForm({
           message: "",
           consent: true,
         });
+        router.push("/thank-you");
       } else {
         setErrorMsg(data.error || "Unable to submit enquiry. Please try again.");
       }

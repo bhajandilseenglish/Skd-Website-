@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import {
   BarChart3,
   PieChart,
@@ -79,6 +80,7 @@ type FormState = {
 };
 
 export default function CorporateTrainingClient() {
+  const router = useRouter();
   const [form, setForm] = useState<FormState>({
     name: "", company: "", email: "", phone: "",
     course: "", participants: "", mode: "", message: "",
@@ -114,6 +116,7 @@ export default function CorporateTrainingClient() {
       if (!res.ok) throw new Error("Submission failed. Please try again.");
       setSuccess(true);
       setForm({ name: "", company: "", email: "", phone: "", course: "", participants: "", mode: "", message: "" });
+      router.push("/thank-you");
     } catch (err) {
       setError(err instanceof Error ? err.message : "Something went wrong.");
     } finally {
